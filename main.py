@@ -10,13 +10,15 @@ The line itself is the entry. It leans on three things only the Moon could
 say: the tides it has spent four billion years pulling, the species that
 started staring back at it, and Earth's lights blinking on below — framed
 as a tired reviewer's one complaint, that humanity calls the blinking
-lights "progress".
+lights "progress". The sting is in the last word: after all that time,
+this is what Earth has to show for itself.
 """
 
 import os
 import sys
 
-# The Moon's review: 123 characters, inside the 1-140 gate.
+# The Moon's review: 123 characters, inside the 1-140 gate (verified by
+# len() on the exact string, not estimated).
 LINE = (
     "Four billion years pulling your tides, and all you've learned is to "
     "stare back at me and call the blinking lights progress."
